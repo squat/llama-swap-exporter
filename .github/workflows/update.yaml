@@ -14,7 +14,7 @@ jobs:
       pull-requests: write
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: DeterminateSystems/determinate-nix-action@v3.20.0
       - uses: DeterminateSystems/update-flake-lock@203e2eb079eca40abff70ea3189192e9adeca500
         with:
